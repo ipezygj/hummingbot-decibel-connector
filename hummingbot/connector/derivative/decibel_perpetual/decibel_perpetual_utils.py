@@ -1,0 +1,5 @@
+""" Technical implementation for Hummingbot Gateway V2.1 - Decibel Utils. """
+REST_URL = "https://api.decibel.exchange"
+WSS_URL = "wss://ws.decibel.exchange/v1"
+TICKER_PRICE_URL = "/v1/ticker/price"
+ORDER_BOOK_URL = "/v1/orderbook"

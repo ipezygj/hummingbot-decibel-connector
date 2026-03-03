@@ -16,7 +16,7 @@ This connector is built using the latest Hummingbot V2.1 standards, prioritizing
 - [x] HMAC Authentication Logic
 - [x] REST/WebSocket Utility Mapping
 - [x] Order Book Data Source Skeleton
-- [ ] User Stream Tracker (Private WS)
+- [x] User Stream Tracker (Private WS Skeleton)
 - [ ] Derivative Class Execution Logic
 
 ## 🚀 Technical Specifications
